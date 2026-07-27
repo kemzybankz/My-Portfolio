@@ -1,0 +1,51 @@
+.about {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 10%;
+}
+
+.about-content {
+    max-width: 900px;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 3rem;
+    color: #00F5FF;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 1.2rem;
+    line-height: 1.8;
+    color: #ddd;
+}
+
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 180px;
+    padding: 25px;
+    border-radius: 15px;
+    background: rgba(255,255,255,.05);
+    backdrop-filter: blur(12px);
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 20px #00F5FF;
+}
+
+.card h3 {
+    color: #00F5FF;
+    font-size: 2rem;
+}

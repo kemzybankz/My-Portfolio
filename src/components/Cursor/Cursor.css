@@ -1,0 +1,72 @@
+.cursor{
+    position:fixed;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#00F5FF;
+    pointer-events:none;
+    transform:translate(-50%,-50%);
+    z-index:9999;
+
+    box-shadow:
+    0 0 10px #00F5FF,
+    0 0 20px #00F5FF,
+    0 0 40px #00F5FF;
+
+    transition:
+    transform .15s ease,
+    width .2s ease,
+    height .2s ease;
+
+    animation:pulseCursor 2s infinite;
+}
+
+.cursor::after{
+    content:"";
+    position:absolute;
+    inset:-10px;
+    border:2px solid rgba(0,245,255,.3);
+    border-radius:50%;
+    animation:ripple 2s infinite;
+}
+
+@keyframes pulseCursor{
+
+0%,100%{
+box-shadow:
+0 0 10px #00F5FF,
+0 0 20px #00F5FF,
+0 0 40px #00F5FF;
+}
+
+50%{
+box-shadow:
+0 0 20px #00F5FF,
+0 0 40px #00F5FF,
+0 0 80px #00F5FF;
+}
+
+}
+
+@keyframes ripple{
+
+0%{
+transform:scale(.8);
+opacity:1;
+}
+
+100%{
+transform:scale(1.8);
+opacity:0;
+}
+
+}
+
+body{
+    cursor:none;
+}
+
+a,
+button{
+    cursor:none;
+}

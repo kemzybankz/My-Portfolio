@@ -1,0 +1,20 @@
+.theme-toggle{
+    position:fixed;
+    right:25px;
+    bottom:95px;
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:50%;
+    background:#00f5ff;
+    color:#111;
+    cursor:pointer;
+    z-index:999;
+    font-size:1.2rem;
+    box-shadow:0 0 15px #00f5ff;
+    transition:.3s;
+}
+
+.theme-toggle:hover{
+    transform:scale(1.1);
+}

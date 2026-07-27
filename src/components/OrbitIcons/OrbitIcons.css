@@ -1,0 +1,51 @@
+.orbit-container{
+    position:absolute;
+    width:320px;
+    height:320px;
+    animation:rotate 15s linear infinite;
+}
+
+.icon{
+    position:absolute;
+    font-size:2rem;
+    color:#00f5ff;
+}
+
+.react{
+    top:0;
+    left:50%;
+}
+
+.js{
+    top:50%;
+    right:0;
+}
+
+.html{
+    bottom:0;
+    left:50%;
+}
+
+.css{
+    top:50%;
+    left:0;
+}
+
+.tailwind{
+    top:20%;
+    right:20%;
+}
+
+.github{
+    bottom:20%;
+    left:20%;
+}
+
+@keyframes rotate{
+    from{
+        transform:rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+    }
+}
